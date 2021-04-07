@@ -4,10 +4,11 @@ En esta Wiki encontrarás toda la información relacionada con el Proyecto Integ
 
 Puedes acceder a cualquiera de ellos en las siguientes secciones de la Wiki:
 
-1. [Documentación del Proyecto](Doc_PI)
-2. [Manual de Despliegue/Instalación](Manual_Despliegue)
-3. [Manual de usuario](Manual_Usuario)
-4. [Entorno de desarrollo](Entorno_desarrollo)
+1. [Inicio](Home) (esta página)
+2. [Documentación del Proyecto](Doc_PI)
+3. [Manual de Despliegue/Instalación](Manual_Despliegue)
+4. [Manual de usuario](Manual_Usuario)
+5. [Entorno de desarrollo](Entorno_desarrollo)
 
 __**Ayuda:**_ [Documentación oficial de Github sobre la creación de páginas](https://docs.github.com/es/github/building-a-strong-community/documenting-your-project-with-wikis)_ 
 
