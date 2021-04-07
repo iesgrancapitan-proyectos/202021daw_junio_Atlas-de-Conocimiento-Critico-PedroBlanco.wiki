@@ -1,6 +1,6 @@
 Bienvenido a la Wiki del Proyecto Integrado _Atlas de Conocimiento Crítico_
 
-En esta Wiki encontrarás toda la información relacionada con el Proyecto Integrado. Desde la documentación oficial del proyecto, como todos los Manuales asociados al mismo, además de información relacionada por el desarrollo del proyecto.
+En esta Wiki encontrarás toda la información relacionada con el Proyecto Integrado. Desde la documentación oficial del proyecto, como todos los Manuales asociados al mismo, además de información relacionada con el desarrollo del proyecto.
 
 Puedes acceder a cualquiera de ellos en las siguientes secciones de la Wiki:
 
