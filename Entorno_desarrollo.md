@@ -1,6 +1,6 @@
 # Entorno de desarrollo
 
-Se está usando un portátil con Windows 10 con [VSCodium], [Git for Windows], [GitHub Desktop] y [Docker Desktop] (con backend WSL2) con varios [contenedores](#Contenedores_de_desarrollo).
+Se está usando un portátil con Windows 10 con [VSCodium], [Git for Windows], [Git Extensions], [GitHub Desktop], [GitHub CLI] y [Docker Desktop] (con backend WSL2) con varios [contenedores](#Contenedores_de_desarrollo).
 
 La aplicación web va a estar desarrollada sobre el framework de PHP [Laravel 8], usando en el frontend el framework de JavaScript [Vue.js].
 
@@ -9,7 +9,7 @@ Para el despliegue (desarrollo, pruebas y producción) la aplicación se distrib
 ## Herramientas
 
 - Editores/IDEs: [VSCodium] (principal) y [Notepad++] (secundario; para ediciones rápidas).
-- Control de versiones: [Git for Windows], [GitHub Desktop] y extensiones de Git para VSCode.
+- Control de versiones: [Git for Windows], [GitHub Desktop], [Git Extensions] y [GitHub CLI] y extensiones de Git para VSCode.
 - Mockups: [Vuegg] (en contenedor [PedroBlanco/vuegg], que es un fork de [vuegg/vuegg] con archivo Dockerfile corregido).
 
 ## Contenedores de desarrollo
@@ -23,7 +23,9 @@ Se están usando los siguientes contenedores para desarrollo:
 
 [VSCodium]: https://vscodium.com/
 [Git for Windows]: https://github.com/git-for-windows/git
+[Git Extensions]: http://gitextensions.github.io/
 [GitHub Desktop]: https://desktop.github.com/
+[GitHub CLI]: https://github.com/cli/cli
 [Docker Desktop]: https://www.docker.com/products/docker-desktop
 [Laravel 8]: https://laravel.com/
 [MariaDB]: https://mariadb.org/
