@@ -1,6 +1,6 @@
 # Entorno de desarrollo
 
-Se está usando un portátil con Windows 10 con el editor [VSCodium], control de versiones con Git (con varias herramientas), sobre varios [contenedores](#Contenedores_de_desarrollo) usando Docker ([Docker Desktop] y [Vagrant] (con backend WSL2) con [VirtualBox].
+Se está usando un portátil con Windows 10 con el editor [VSCodium], control de versiones con Git (con varias herramientas), sobre varios [contenedores](#Contenedores_de_desarrollo) usando Docker ([Docker Desktop] y [Vagrant].
 
 La aplicación web va a estar desarrollada sobre el framework de PHP [Laravel 8], usando en el frontend el framework de JavaScript [Vue.js].
 
@@ -14,7 +14,7 @@ Para el despliegue (desarrollo, pruebas y producción) la aplicación se distrib
 - Control de versiones: [Git for Windows], [GitHub Desktop], [Git Extensions] y [GitHub CLI] y extensiones de Git para VSCode.
 - Mockups: [Vuegg] (en contenedor [PedroBlanco/vuegg], que es un fork de [vuegg/vuegg] con archivo Dockerfile corregido).
 - Contenedores: [Docker] y [Vagrant].
-- Varios: [PuTTY]
+- Varios: [PuTTY].
 
 ---
 
@@ -35,7 +35,7 @@ Se están usando los siguientes contenedores de Docker para desarrollo:
 
 _En progreso..._
 
----
+Se está intentando usar [Vagrant] con backend WSL2 y/o [VirtualBox], según las instrucciones de [Laravel Homestead] para montar el entorno de desarrollo recomendado.
 
 [VSCodium]: https://vscodium.com/
 [Git for Windows]: https://github.com/git-for-windows/git
@@ -54,3 +54,5 @@ _En progreso..._
 [bitnami/laravel]: https://hub.docker.com/r/bitnami/laravel/
 [PuTTY]: https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
 [VirtualBox]: https://www.virtualbox.org/wiki/Downloads
+[Vagrant]: https://www.vagrantup.com/
+[Laravel Homestead]: https://laravel.com/docs/8.x/homestead

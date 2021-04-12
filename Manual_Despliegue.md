@@ -1,4 +1,4 @@
-## Manual de Despliegue
+# Manual de Despliegue
 
 _Sección dedicada al desarrollo de la documentación necesaria para el despliegue/instalación del Proyecto Integrado._
 
@@ -6,9 +6,8 @@ _Está página tendrá el indice de contenidos del manual, y sus correspondiente
 
 ---
 
-### Indice de contenidos
+## Indice de contenidos
 
 1. Apartado 1
 2. Apartado 2
 3. ....
-

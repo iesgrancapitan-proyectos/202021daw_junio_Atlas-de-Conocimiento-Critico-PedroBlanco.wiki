@@ -1,9 +1,10 @@
 # Módulo de Proyecto Integrado
-## Proyecto: _Título_
-### Curso <20xx/20xx>
 
-### _Nombre del alumno 1 - Curso_
-### _Nombre del alumno 2 - Curso_
+## Proyecto: _Atlas de Conocimiento Crítico_
+
+### Curso: 2020/2021
+
+### Alumno: Pedro Blanco Wasmer - 2DAW
 
 ---
 
@@ -23,10 +24,10 @@
    1. Herramientas hardware
    2. Herramientas software
    3. Personal
-   4.  Presupuesto
+   4. Presupuesto
 8. [Conclusiones](8Doc_Conclusiones)
    1. Grado de consecución de objetivos
    2. Problemas encontrados
-   3.  Futuras mejoras
+   3. Futuras mejoras
 9. [Referencias / bibliografía](9Doc_Referencias_Bibliografia)
 10. [Anexos](10Doc_Anexos)
