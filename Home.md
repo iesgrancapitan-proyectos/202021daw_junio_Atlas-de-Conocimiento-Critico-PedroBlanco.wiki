@@ -14,4 +14,4 @@ Puedes acceder a cualquiera de ellos en las siguientes secciones de la Wiki:
 
 __**Ayuda:**_ [Documentación oficial de Github sobre la creación de páginas](https://docs.github.com/es/github/building-a-strong-community/documenting-your-project-with-wikis)_
 
-__**Nota:**_ En proceso de sustituir el texto genérico en cursiva en todos los documentos por la información correcta.
+__**Nota:**_ En proceso de sustituir el texto genérico en cursiva en todos los documentos por la información correcta._
