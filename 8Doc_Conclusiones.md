@@ -1,5 +1,3 @@
-[toc]
-
 ## 8. Conclusiones
 
 ### 8.1. Grado de consecución de objetivos

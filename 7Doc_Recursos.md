@@ -1,5 +1,3 @@
-[toc]
-
 ## 7. Recursos
 
 ### 7.1. Herramientas hardware

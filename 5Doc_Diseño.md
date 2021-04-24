@@ -1,5 +1,3 @@
-[toc]
-
 ## 5. Diseño
 
 ### 5.1. Diseño general

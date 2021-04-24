@@ -1,5 +1,3 @@
-[toc]
-
 ## 1. Introducción
 
 _Breve introducción al problema propuesto._
@@ -26,9 +24,9 @@ Un _mapa de conocimiento crítico_ es la estructura que va a dar forma a las con
 
 Aunque se use la palabra *mapa*, el término no se refiere a una representación geográfica de los recursos, sino a una relación conceptual entre los conocimientos críticos de la organización, su rango de criticidad, quién tiene y quién necesita esos conocimientos, además de otros aspectos también importantes.
 
-Entre los objetivos del Grupo _"Identificación del Conocimiento Crítico"_ está _"Difundir la metodología para elaborar mapas de conocimiento crítico"_~sic~ y en esta línea, en la actual convocatoria (2020-2021), la Coordinación del Programa _"Embajadores del Conocimiento"_ ha lanzado una propuesta al grupo:
+Entre los objetivos del Grupo _"Identificación del Conocimiento Crítico"_ está _"Difundir la metodología para elaborar mapas de conocimiento crítico"_ y en esta línea, en la actual convocatoria (2020-2021), la Coordinación del Programa _"Embajadores del Conocimiento"_ ha lanzado una propuesta al grupo:
 
->  realizar un _"Directorio de Mapas de Conocimiento Crítico"_, concretamente con forma de _"mapa geolocalizado"_~sic~
+>  realizar un _"Directorio de Mapas de Conocimiento Crítico"_, concretamente con forma de _"mapa geolocalizado"_
 
 ### 1.2. Referencias
 
