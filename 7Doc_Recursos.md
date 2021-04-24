@@ -1,3 +1,5 @@
+[toc]
+
 ## 7. Recursos
 
 ### 7.1. Herramientas hardware
@@ -100,6 +102,12 @@ La aplicación [PuTTY] es un cliente de SSH para Windows con muchas característ
 
 Para usarlo, he tenido que modificar un par de líneas del _Dockerfile_ original, por lo que he hecho un _fork_ del repositorio original en [PedroBlanco/vuegg] y he generado un contenedor local a partir de este último repositorio.
 
+#### Typora
+
+El editor de _markdown_ [Typora] tiene como características principales su simplicidad a la hora de escribir sin distracciones, su previsualización automática en vivo y seguir el principio <abbr title="What You See Is What You Mean">WYSIWYM</abbr>, lo que permite centrarse en escribir
+
+He usado principalmente [Typora] para editar las documentación del Wiki del repositorio principal.
+
 ## 7.3. Personal
 
 
@@ -137,3 +145,5 @@ Para usarlo, he tenido que modificar un par de líneas del _Dockerfile_ original
 [Laravel Sail]: https://laravel.com/docs/8.x/sail
 [Laradock]: https://laradock.io/
 [Bitnami]: https://bitnami.com/
+[Typora]: https://typora.io/
+
