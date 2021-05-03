@@ -34,6 +34,13 @@ a orientado a realizar aplicaciones de cualquier complejidad en unos tiempos muy
 
 El portal [OPIMEC] ha sido desarrollado íntegramente por personal propio de la [Escuela Andaluza de Salud Pública].
 
+#### Curso de Mapeo de Iniciativas Innovadoras en la Junta de Andalucía
+
+- https://pedroblanco.github.io/mapeo/
+- https://luciaquirogarey.wixsite.com/innovacatalogojunta
+- https://pedroblancowasmer.wixsite.com/mapeo/lista-ficha-mapeo
+
+
 [OPIMEC]: https://www.opimec.org/
 [Escuela Andaluza de Salud Pública]: https://www.easp.es/
 [Consejería de Salud y Familias]: https://juntadeandalucia.es/organismos/saludyfamilias.html
