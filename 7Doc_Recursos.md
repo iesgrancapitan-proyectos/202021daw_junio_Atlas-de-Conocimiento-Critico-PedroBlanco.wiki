@@ -100,9 +100,19 @@ La aplicación [PuTTY] es un cliente de SSH para Windows con muchas característ
 
 Para usarlo, he tenido que modificar un par de líneas del _Dockerfile_ original, por lo que he hecho un _fork_ del repositorio original en [PedroBlanco/vuegg] y he generado un contenedor local a partir de este último repositorio.
 
+Hasta el momento su uso ha sido marginal, por estar trabajando más con el backend y la conexión con el frontend.
+
+#### Vue Design System
+
+[Vue Design System] es una herramienta de software libre (licencia MIT) para construir Sistemas de Diseño de Interfaz de Usuario (*UI Design Systems*) con la librería [Vue.js]. Proporciona un conjunto de herramientas organizadas, patrones y prácticas que sirven como fundamento para el desarrollo de aplicaciones.
+
+Entre los patrones que menciona está el Diseño Atómico (*Atomic Design*), también utilizado por el el [Sistema de diseño del modelo de servicios digitales], parte del [Manual de Identidad Corporativa] de la [Junta de Andalucía].
+
+He tomado el repositorio de [viljamis/vue-design-system] y he creado un fork en [PedroBlanco/vue-design-system].
+
 #### Typora
 
-El editor de _markdown_ [Typora] tiene como características principales su simplicidad a la hora de escribir sin distracciones, su previsualización automática en vivo y seguir el principio <abbr title="What You See Is What You Mean">WYSIWYM</abbr>, lo que permite centrarse en escribir
+El editor de _markdown_ [Typora] tiene como características principales su simplicidad a la hora de escribir sin distracciones, su previsualización automática en vivo y seguir el principio <abbr title="What You See Is What You Mean">WYSIWYM</abbr>, lo que permite centrarse en escribir.
 
 He usado principalmente [Typora] para editar las documentación del Wiki del repositorio principal.
 
@@ -144,4 +154,9 @@ He usado principalmente [Typora] para editar las documentación del Wiki del rep
 [Laradock]: https://laradock.io/
 [Bitnami]: https://bitnami.com/
 [Typora]: https://typora.io/
-
+[Vue Design System]: https://vueds.com/
+[viljamis/vue-design-system]: https://github.com/viljamis/vue-design-system
+[PedroBlanco/vue-design-system]: https://github.com/PedroBlanco/vue-design-system
+[Junta de Andalucía]: https://juntadeandalucia.es/index.html
+[Manual de Identidad Corporativa]: https://juntadeandalucia.es/organismos/presidenciaadministracionpublicaeinterior/areas/comunicacion-social/identidad-corporat-JdA.html
+[Sistema de diseño del modelo de servicios digitales]: http://lajunta.es/msdsistemadiseno
