@@ -34,9 +34,9 @@ El portal [OPIMEC] ha sido desarrollado íntegramente por personal propio de la 
 
 #### Curso de Mapeo de Iniciativas Innovadoras en la Junta de Andalucía
 
-* [https://pedroblanco.github.io/mapeo/]
-* [https://luciaquirogarey.wixsite.com/innovacatalogojunta]
-* [https://pedroblancowasmer.wixsite.com/mapeo/lista-ficha-mapeo]
+* [https://pedroblanco.github.io/mapeo/](https://pedroblanco.github.io/mapeo/)
+* [https://luciaquirogarey.wixsite.com/innovacatalogojunta](https://luciaquirogarey.wixsite.com/innovacatalogojunta)
+* [https://pedroblancowasmer.wixsite.com/mapeo/lista-ficha-mapeo](https://pedroblancowasmer.wixsite.com/mapeo/lista-ficha-mapeo)
 
 [OPIMEC]: https://www.opimec.org/
 [Escuela Andaluza de Salud Pública]: https://www.easp.es/
