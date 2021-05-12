@@ -12,7 +12,7 @@ Concretamente, el Grupo _"Identificación de Conocimiento Crítico"_ trabaja con
 
 Podemos definir el _conocimiento crítico_ como
 
-> aquel que sostiene tu ventaja competitiva, que en el ámbito laboral es la razón por la que los clientes prefieren a tu empresa respecto de los competidores.
+> aquel que sostiene tu ventaja competitiva, que en el ámbito laboral es la razón por la que los clientes prefieren a tu empresa respecto de los competidores
 
 Un _mapa de conocimiento crítico_ es la estructura que va a dar forma a las conexiones entre los diferentes (pero normalmente relacionados) _conocimientos críticos_ de una organización y debe responder a las siguientes preguntas:
 
@@ -26,13 +26,16 @@ Aunque se use la palabra *mapa*, el término no se refiere a una representación
 
 Entre los objetivos del Grupo _"Identificación del Conocimiento Crítico"_ está _"Difundir la metodología para elaborar mapas de conocimiento crítico"_ y en esta línea, en la actual convocatoria (2020-2021), la Coordinación del Programa _"Embajadores del Conocimiento"_ ha lanzado una propuesta al grupo:
 
->  realizar un _"Directorio de Mapas de Conocimiento Crítico"_, concretamente con forma de _"mapa geolocalizado"_
+> realizar un _"Directorio de Mapas de Conocimiento Crítico"_, concretamente con forma de _"mapa geolocalizado"_
+
+En el _"Taller de Seguimiento de Proyectos de Embajadores del Conocimiento 2020/2021"_ (realizado los días 22 y 23 de marzo de 2021), se presentó una idea general de este reto al resto de los grupos, quedando su desarrollo a cargo del alumno.
 
 ### 1.2. Referencias
 
-* Blog de Gestión del Conocimiento en la web del IAAP: https://ws168.juntadeandalucia.es/iaap/gestiondelconocimiento/
-  * Introducción a la Identificación del Conocimiento Crítico:  https://ws168.juntadeandalucia.es/iaap/gestiondelconocimiento/identificacion-del-conocimiento-critico-y-esto-que-es/
-
+* Blog de Gestión del Conocimiento en la web del IAAP: [https://ws168.juntadeandalucia.es/iaap/gestiondelconocimiento/]
+  * Introducción a la Identificación del Conocimiento Crítico: [https://ws168.juntadeandalucia.es/iaap/gestiondelconocimiento/identificacion-del-conocimiento-critico-y-esto-que-es/]
 * Wiki de Gestión del Conocimiento: [https://ws086.juntadeandalucia.es/wikigestionC/index.php?title=P%C3%A1gina_principal](https://ws086.juntadeandalucia.es/wikigestionC/index.php?title=Página_principal)
   * Entrada de _"Mapa de Conocimiento Crítico"_: [https://ws086.juntadeandalucia.es/wikigestionC/index.php?title=Mapa_de_Conocimiento_Cr%C3%ADtico](https://ws086.juntadeandalucia.es/wikigestionC/index.php?title=Mapa_de_Conocimiento_Crítico)
-* Presentación del Grupo _"Identificación del Conocimiento Crítico"_ en la _"III Jornada Gestión del Conocimiento"_: https://youtu.be/6D2t0164dwg
+* Presentación del Grupo _"Identificación del Conocimiento Crítico"_ en la _"III Jornada Gestión del Conocimiento"_: [https://youtu.be/6D2t0164dwg]
+* Presentación en el _"Taller de Seguimiento de Proyectos de Embajadores del Conocimiento 2020/2021"_ (22-23 de marzo de 2021):
+  * Páginas 16 a 20: [https://view.genial.ly/5c8f6abf6f346c722637870a/presentation-seguimiento-proyectos-km-2021]
