@@ -4,8 +4,6 @@
 
 _Descripción del estado actual del problema propuesto. Si ya hay una solución, describirla._
 
-
-
 ### 3.2. Estudio de soluciones existentes
 
 _Búsqueda y descripción de soluciones a ese problema ya instaladas en otros sitios._
@@ -25,21 +23,20 @@ Actualmente, el Observatorio sigue en funcionamiento, pero ha pasado a segundo p
 
 Desde el punto de vista técnico, el portal [OPIMEC] está implementado mediante:
 
-- [Python]: Lenguaje de programación interpretado cuya filosofía hace hincapié en una sintaxis muy limpia y un código legible.
-- [Django]: Framework web de alto nivel escrito en [Python] que favorece un desarrollo rápido y un diseño limpio y pragmático. Est
+* [Python]: Lenguaje de programación interpretado cuya filosofía hace hincapié en una sintaxis muy limpia y un código legible.
+* [Django]: Framework web de alto nivel escrito en [Python] que favorece un desarrollo rápido y un diseño limpio y pragmático. Est
 a orientado a realizar aplicaciones de cualquier complejidad en unos tiempos muy razonables. Entre las características que destacan están:
-  - Velocidad de desarrollo.
-  - Seguridad.
-  - Escalabilidad.
+  * Velocidad de desarrollo.
+  * Seguridad.
+  * Escalabilidad.
 
 El portal [OPIMEC] ha sido desarrollado íntegramente por personal propio de la [Escuela Andaluza de Salud Pública].
 
 #### Curso de Mapeo de Iniciativas Innovadoras en la Junta de Andalucía
 
-- https://pedroblanco.github.io/mapeo/
-- https://luciaquirogarey.wixsite.com/innovacatalogojunta
-- https://pedroblancowasmer.wixsite.com/mapeo/lista-ficha-mapeo
-
+* [https://pedroblanco.github.io/mapeo/]
+* [https://luciaquirogarey.wixsite.com/innovacatalogojunta]
+* [https://pedroblancowasmer.wixsite.com/mapeo/lista-ficha-mapeo]
 
 [OPIMEC]: https://www.opimec.org/
 [Escuela Andaluza de Salud Pública]: https://www.easp.es/

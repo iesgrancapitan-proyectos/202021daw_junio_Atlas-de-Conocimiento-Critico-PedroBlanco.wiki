@@ -32,11 +32,11 @@ Como editor secundario para ediciones rápidas y para _git commit_ desde la lín
 
 Los paquetes y extensiones de Git que estoy usando son:
 
-- [Git for Windows]
-- [Git Extensions]
-- [GitHub Desktop]
-- [GitHub Desktop CLI]
-- Extensiones de Git para [Visual Studio Code] (instaladas en [VSCodium])
+* [Git for Windows]
+* [Git Extensions]
+* [GitHub Desktop]
+* [GitHub Desktop CLI]
+* Extensiones de Git para [Visual Studio Code] (instaladas en [VSCodium])
 
 ### 7.2.3. Lenguaje, librerías y _frameworks_
 
@@ -52,7 +52,7 @@ Voy a usar el framework [Laravel 8], usando en el frontend el _framework_ de Jav
 
 #### Contenedores Docker
 
-Tanto para desarrollo como para pruebas y despliegue producción la aplicación se instala mediante contenedores [Docker], siguiendo el principio de 
+Tanto para desarrollo como para pruebas y despliegue producción la aplicación se instala mediante contenedores [Docker], siguiendo el principio de
 
 La implementación de contenedores [Docker] en Windows es [Docker Desktop]. En el caso de esta aplicación se configurará para usar contenedores Linux y usará como _backend_ el Subsistema de Windows para Linux v2 ([WSL2]).
 
@@ -118,13 +118,7 @@ He usado principalmente [Typora] para editar las documentación del Wiki del rep
 
 ## 7.3. Personal
 
-
-
 ## 7.4. Presupuesto
-
-
-
-
 
 [VSCodium]: https://vscodium.com/
 [Git for Windows]: https://github.com/git-for-windows/git
