@@ -116,6 +116,12 @@ El editor de _markdown_ [Typora] tiene como características principales su simp
 
 He usado principalmente [Typora] para editar las documentación del Wiki del repositorio principal.
 
+#### Github Wikito Converter
+
+Es un generador de documentación a partir de un Wiki de GitHub (o con formato en Markdown), disponible en el repositorio de GitHub [yakivmospan/github-wikito-converter].
+
+Lo estoy usando para generar una versión temprana de la documentación que pueda ser fácilmente descargable y compartible con el resto del grupo de Identificación de Conocimiento Crítico.
+
 ## 7.3. Personal
 
 ## 7.4. Presupuesto
@@ -154,3 +160,4 @@ He usado principalmente [Typora] para editar las documentación del Wiki del rep
 [Junta de Andalucía]: https://juntadeandalucia.es/index.html
 [Manual de Identidad Corporativa]: https://juntadeandalucia.es/organismos/presidenciaadministracionpublicaeinterior/areas/comunicacion-social/identidad-corporat-JdA.html
 [Sistema de diseño del modelo de servicios digitales]: http://lajunta.es/msdsistemadiseno
+[yakivmospan/github-wikito-converter]: https://github.com/yakivmospan/github-wikito-converter
