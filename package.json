@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "github-wikito-converter": "^1.5.3"
+  },
+  "scripts": {
+    "build": "npx --package=github-wikito-converter -- gwtc -n Documentacion -o export --toc _Sidebar.md --toctitle Contenidos -t Documentación --css css/fix-wiki.css --logo-img images/Logotipo_documentacion.png ."
+  }
+}
