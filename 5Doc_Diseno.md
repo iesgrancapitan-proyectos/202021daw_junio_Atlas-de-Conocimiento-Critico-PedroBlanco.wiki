@@ -10,5 +10,12 @@ _Todos los detalles de la solución propuesta._
 
 #### 5.2.1. Diagrama Entidad-Relación
 
-[[/images/2021-04-17_Modelo_de_datos.jpg|Modelo de datos (actualizado a 2021-04-17)]]
+Imagen - Modelo de datos -actualizado a 2021-04-17-
 
+##### Enlace _GFM_ (ver 10.1. en [Anexos])
+[[/images/2021-04-17_Modelo_de_datos.jpg|alt="Modelo de datos -actualizado a 2021-04-17-"]]
+
+##### Enlace _alternativo_ (ver 10.1. en [Anexos])
+![Modelo de datos -actualizado a 2021-04-17-](images/2021-04-17_Modelo_de_datos.jpg)
+
+[Anexos]: 10Doc_Anexos
