@@ -18,10 +18,10 @@
    1. Estado actual
    2. Estudio de soluciones existentes
 4. [Plan de trabajo](4Doc_Plan_Trabajo)
-5. [Diseño](5Doc_Diseño)
+5. [Diseño](5Doc_Diseno)
    1. Diseño general
    2. Diseño detallado
-6. [Implantación](6Doc_Implantación)
+6. [Implantación](6Doc_Implantacion)
 7. [Recursos](7Doc_Recursos)
    1. Herramientas hardware
    2. Herramientas software
