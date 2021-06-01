@@ -34,8 +34,8 @@ En el _"Taller de Seguimiento de Proyectos de Embajadores del Conocimiento 2020/
 
 * Blog de Gestión del Conocimiento en la web del IAAP: [https://ws168.juntadeandalucia.es/iaap/gestiondelconocimiento/](https://ws168.juntadeandalucia.es/iaap/gestiondelconocimiento/)
   * Introducción a la Identificación del Conocimiento Crítico: [https://ws168.juntadeandalucia.es/iaap/gestiondelconocimiento/identificacion-del-conocimiento-critico-y-esto-que-es/](https://ws168.juntadeandalucia.es/iaap/gestiondelconocimiento/identificacion-del-conocimiento-critico-y-esto-que-es/)
-* Wiki de Gestión del Conocimiento: [https://ws086.juntadeandalucia.es/wikigestionC/index.php?title=P%C3%A1gina_principal](https://ws086.juntadeandalucia.es/wikigestionC/index.php?title=Página_principal)
-  * Entrada de _"Mapa de Conocimiento Crítico"_: [https://ws086.juntadeandalucia.es/wikigestionC/index.php?title=Mapa_de_Conocimiento_Cr%C3%ADtico](https://ws086.juntadeandalucia.es/wikigestionC/index.php?title=Mapa_de_Conocimiento_Crítico)
+* Wiki de Gestión del Conocimiento: [https://ws168.juntadeandalucia.es/wikigestionC/index.php?title=P%C3%A1gina_principal](https://ws168.juntadeandalucia.es/wikigestionC/index.php?title=Página_principal)
+  * Entrada de _"Mapa de Conocimiento Crítico"_: [https://ws168.juntadeandalucia.es/wikigestionC/index.php?title=Mapa_de_Conocimiento_Cr%C3%ADtico](https://ws168.juntadeandalucia.es/wikigestionC/index.php?title=Mapa_de_Conocimiento_Crítico)
 * Presentación del Grupo _"Identificación del Conocimiento Crítico"_ en la _"III Jornada Gestión del Conocimiento"_: [https://youtu.be/6D2t0164dwg](https://youtu.be/6D2t0164dwg)
 * Presentación en el _"Taller de Seguimiento de Proyectos de Embajadores del Conocimiento 2020/2021"_ (22-23 de marzo de 2021):
   * Páginas 16 a 20: [https://view.genial.ly/5c8f6abf6f346c722637870a/presentation-seguimiento-proyectos-km-2021](https://view.genial.ly/5c8f6abf6f346c722637870a/presentation-seguimiento-proyectos-km-2021)
