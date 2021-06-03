@@ -1,3 +1,12 @@
 p.page + h1, span.toc + h2 {
     display: none;
 }
+
+@media print {
+    .page {
+        page-break-after: always;
+    }
+    div.col-md-3, #Home {
+        display: none;
+    }
+}
