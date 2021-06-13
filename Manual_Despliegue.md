@@ -1,4 +1,4 @@
-# Manual de Despliegue
+# Manual de Despliegue de la aplicación Atlas
 
 _Sección dedicada al desarrollo de la documentación necesaria para el despliegue/instalación del Proyecto Integrado._
 
@@ -6,8 +6,194 @@ _Está página tendrá el indice de contenidos del manual, y sus correspondiente
 
 ---
 
-## Indice de contenidos
+## Configuración y despliegue inicial
 
-1. Apartado 1
-2. Apartado 2
-3. ....
+### Descarga del repositorio
+
+Cambiar ```develop``` por la rama que deseemos utilizar y ejecutar la orden en el raiz del directorio:
+
+```shell
+git clone --recurse-submodules --branch develop https://github.com/iesgrancapitan-proyectos/202021daw_junio_Atlas-de-Conocimiento-Critico-PedroBlanco.git atlas
+```
+
+La carpeta ```atlas``` no debe existir o debe estar vacía.
+
+### Configuración del framework Laravel
+
+Crear atlas/atlas/.env mediante copia de atlas/atlas/.env.example modificando:
+
+```ini
++APP_NAME=Atlas
++APP_ENV=local
+APP_KEY=
++APP_DEBUG=true
++APP_URL=http://localhost
+
+LOG_CHANNEL=stack
+LOG_LEVEL=debug
+
+DB_CONNECTION=mysql
++DB_HOST=mariadb
+DB_PORT=3306
++DB_DATABASE=atlas
++DB_USERNAME=atlas
++DB_PASSWORD=atlas
+```
+
+* Nota: Poniendo ```APP_DEBUG=false``` estamos diciendo a Laravel que vamos a ejecutar la aplicación en un entorno de producción. FIXME: Hay que comprobar los cambios que debemos realizar (y los que Laravel realiza)
+
+### Configuración de los contenedores
+
+Crear ```atlas/laradock-atlas-daw/.env``` mediante copia de ```atlas/laradock-atlas-daw/.env.example``` modificando:
+
+```ini
++COMPOSE_FILE=docker-compose.prod.yml
+
++COMPOSE_PROJECT_NAME=atlas
+```
+
+La segunda línea es opcional y sirve para prefijar los contenedores y distinguirlos de otros (es útil en caso de usar varios proyectos con Laradock).
+
+### Configurar nginx
+
+Configurar en ```laradock-atlas-daw\nginx\sites\atlas.conf``` la línea apropiada (nombre por el que queremos que responda la máquina):
+
+```conf
+    server_name atlas.test;
+```
+
+```conf
+server {
+
+    listen 80;
+    listen [::]:80;
+
+    # For https
+    # listen 443 ssl;
+    # listen [::]:443 ssl ipv6only=on;
+    # ssl_certificate /etc/nginx/ssl/default.crt;
+    # ssl_certificate_key /etc/nginx/ssl/default.key;
+
+    server_name atlas.test;
+    root /var/www/atlas/public;
+    index index.php index.html index.htm;
+
+    location / {
+         try_files $uri $uri/ /index.php$is_args$args;
+    }
+
+    location ~ \.php$ {
+        try_files $uri /index.php =404;
+        fastcgi_pass php-upstream;
+        fastcgi_index index.php;
+        fastcgi_buffers 16 16k;
+        fastcgi_buffer_size 32k;
+        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        #fixes timeouts
+        fastcgi_read_timeout 600;
+        include fastcgi_params;
+    }
+
+    location ~ /\.ht {
+        deny all;
+    }
+
+    location /.well-known/acme-challenge/ {
+        root /var/www/letsencrypt/;
+        log_not_found off;
+    }
+
+    error_log /var/log/nginx/laravel_error.log;
+    access_log /var/log/nginx/laravel_access.log;
+}
+```
+
+### Creación de los contenedores
+
+Creamos los contenedores y los levantamos con la orden:
+
+```shell
+atlas/laradock-atlas-daw$ docker-compose up -d
+```
+
+### Configuración inicial de los datos de la aplicación
+
+Ejecutar dentro del contenedor ```workspace```:
+
+```shell
+composer install
+npm install && npm run dev
+
+php artisan key:generate
+php artisan migrate --seed
+php artisan config:cache
+```
+
+Después ya no necesitamos el contenedor ```workspace``` y podemos pararlo.
+
+* Nota 1: FIXME: ¿Cambiar npm para usar ```npm install --production && npm run prod``` (es así?)? Hace falta comprobar que no se instalan las dependencias de desarrollo.
+* Nota 2: FIXME: En producción creo que debe forzarse la siembra de la BD.
+* Nota 3: FIXME: ¿Es necesaria la limpieza de configuración?
+* Nota 4: FIXME: Hay que tener en cuenta el directorio de entrada a ```workspace``` o ejecutarlo mediante ```docker exec```
+* Nota 5: FIXME: Script/Contenedor para configuración inicial o después de una actualización (ver https://docs.docker.com/compose/profiles/ )
+* Nota 6: FIXME: Automatizar la instalación de la aplicación
+
+## Actualización de la aplicación
+
+* Nota: FIXME: ¿Hay que poner la aplicación en modo mantenimiento con php artisan down? ¿Sobrevive esa configuración a un git pull?
+
+### Parada y eliminación de contenedores
+
+Paramos y eliminamos los contenedores con:
+
+```shell
+atlas/laradock-atlas-daw$ docker-compose down
+```
+
+### Descarga de la actualización
+
+Actualizamos la aplicación mediante git:
+
+```shell
+atlas$ git pull --recurse-submodules
+```
+
+### Reconfiguración de servicios
+
+#### Reconfiguración de Nginx
+
+Reconfiguramos nginx si hiciera falta antes de recrear y reiniciar el contenedor.
+
+#### Cambio de contraseña del superusuario inicial
+
+Editamos el archivo ```atlas/database/seeders/UserSeeder.php``` y cambiamos el contenido de ```Hash:make('password')``` a otro, p.e. para usar ```contraseña``` sería ```Hash:make('contraseña')```
+
+### Generación y arranque de los contenedores
+
+Volvemos a generar e iniciar los contenedores que hemos parado y eliminado anteriormente:
+
+```shell
+atlas/laradock-atlas-daw$ docker-compose up -d
+```
+
+### Reconfiguración de la aplicación
+
+Con la actualización puede que sea necesario reconfigur la aplicación y la BD (p.e. si ha habido cambios en el esquema).
+
+Para ello, ejecutamos en el contenedor ```workspace``` (el nombre variará en cada instalación según la configuración) las siguientes órdenes:
+
+```shell
+docker exec -w /var/www/atlas <contenedor_workspace> composer install
+docker exec -w /var/www/atlas <contenedor_workspace> npm install && npm run dev
+
+docker exec -w /var/www/atlas <contenedor_workspace> php artisan key:generate
+docker exec -w /var/www/atlas <contenedor_workspace> php artisan migrate --seed
+docker exec -w /var/www/atlas <contenedor_workspace> php artisan config:cache
+```
+
+Después ya no necesitamos el contenedor ```workspace``` y podemos pararlo.
+
+* Nota: FIXME: ¿Hay que limpiar más cachés aparte de la de configuración, p.e. iconos, ...?
+* Nota 2: FIXME: Hay que tener en cuenta el directorio de entrada a ```workspace``` y/o ejecutarlo mediante ```docker exec ...```
+* Nota 3: FIXME: Reconfigurar nginx antes de iniciar los contenedores o hacer que la configuración sobreviva a un pull.
+* Nota 4: FIXME: Automatizar la actualización de la aplicación
