@@ -10,10 +10,19 @@ _Está página tendrá el indice de contenidos del manual, y sus correspondiente
 
 * Linux:
   * Arquitectura: ```amd64```.
+  * Acceso a consola (p.e. SSH).
+  * Ejecutable ```envsubst```
+  * Puertos libres y abiertos:
+    * 80, 443:
+      * Aplicación Atlas.
+    * 8081: (opcional)
+      * Adminer, gestión de la BD.
+    * 2222: (opcional)
+      * Acceso SSH al contenedow ```workspace```.
+  * Ejecutable
 * Docker:
-  * Versión: 17.12.0+
-    * Versión mínima para soportar archivos Compose versión 3.5, pero se recomienda tener la versión estable más actualizada
-    * Versión utilizada: 20.10.7 a 2021-06-02).
+  * Versión utilizada: 20.10.7 a 2021-06-02).
+    * La versión mínima para soportar archivos Compose versión 3.5 es la 17.12.0+, pero se recomienda tener la versión estable más actualizada.
   * Componente ```Docker-compose``` instalado:
     * Versión utilizada: 1.29.2 a 2021-05-10.
     * Necesita ```Python 3```.
@@ -32,7 +41,7 @@ La carpeta ```atlas``` no debe existir o debe estar vacía.
 
 ### Configuración del framework Laravel
 
-Crear atlas/atlas/.env mediante copia de atlas/atlas/.env.example modificando las líneas marcadas con ```+```:
+Crear ```atlas/atlas/.env``` mediante copia de ```atlas/atlas/.env.example``` modificando las líneas marcadas con ```+```:
 
 ```ini
 +APP_NAME=Atlas
@@ -133,14 +142,53 @@ Creamos los contenedores y los levantamos con la orden:
 atlas/laradock-atlas-daw$ docker-compose up -d
 ```
 
-### Configuración inicial de los datos de la aplicación
+### Configuración inicial 
+
+#### Creación y configuración de la base de datos
+
+##### Opción A: Tomar los valores de configuración de forma automática
+
+A continuación, ejecutaremos en el directorio raiz del repositorio ```atlas/``` (del que cuelgan ```atlas/``` y ```laradock-atlas-daw```):
+
+```shell
+set -a
+source atlas/.env
+source laradock-atlas-daw/.env
+envsubst < install/atlas-init.sql | docker exec -it <contenedor_mariadb> mysql -u root --password=$MARIADB_ROOT_PASSWORD
+```
+
+##### Opción B: Tomar los valores de configuración de forma manual (o por defecto)
+
+Si hemos cambiado el archivo ```atlas/atlas/.env``` las credenciales de MARIADB, deberemos editar el archivo ```install/atlas-init-default.sql``` y cargarlo en la base de datos que está en el contenedor ```mariadb``` averiguando su dirección IP y ejecutando en conjunto:
+
+```shell
+docker ps | grep mariadb
+```
+
+Aquí nos aparece los contenedores con mariadb en ejecución; deberemos buscar el primer campo de nuestro contenedor, que será <id_contenedor> en la siguiente orden
+
+```shell
+docker container inspect <id_contenedor> | grep \"IPAddress\"
+```
+
+De aquí tomaremos la dirección IP para usarla a continuación como <IP_contenedor>
+
+```shell
+cat install/atlas-init-default.sql | mysql -h <IP_contenedor> -u root -p
+```
+
+Aquí nos pedirá la contraseña configurada en ```laradock-atlas-daw/.env``` como ```MARIADB_ROOT_PASSWORD```
+
+Si todo va bien __no veremos ningún mensaje__ como resultado.
+
+#### Datos de la aplicación
 
 Ejecutar dentro del contenedor ```workspace```:
 
 ```shell
 docker exec -w /var/www/atlas <contenedor_workspace> composer install
-docker exec -w /var/www/atlas <contenedor_workspace> npm install && npm run dev
-
+docker exec -w /var/www/atlas <contenedor_workspace> npm install
+docker exec -w /var/www/atlas <contenedor_workspace> npm run dev
 docker exec -w /var/www/atlas <contenedor_workspace> php artisan key:generate
 docker exec -w /var/www/atlas <contenedor_workspace> php artisan migrate --seed
 docker exec -w /var/www/atlas <contenedor_workspace> php artisan config:cache
