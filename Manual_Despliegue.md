@@ -9,7 +9,7 @@ _Está página tendrá el indice de contenidos del manual, y sus correspondiente
 ## Requisitos del sistema
 
 * Linux:
-  * Arquitectura: ```amd64```.
+  * Arquitectura: ```x86_64 / amd64```.
   * Acceso a consola (p.e. SSH).
   * Ejecutable ```envsubst```
     * En Debian y derivadas suele estar en el paquete ```gettext-base```
