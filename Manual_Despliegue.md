@@ -21,7 +21,7 @@ _Está página tendrá el indice de contenidos del manual, y sus correspondiente
     * 2222: (opcional)
       * Acceso SSH al contenedor ```atlas_workspace```.
   * Ejecutable ```mysql``` (cliente de consola de mysql/mariadb).
-    * En Debian y derivadas se puede usar los paquetes ```mariadb-client``` y ```mysql-client```
+    * En Debian y derivadas se pueden usar los paquetes ```mariadb-client``` y ```mysql-client```
 * Docker:
   * Versión utilizada: 20.10.7 a 2021-06-02.
     * La versión mínima para soportar archivos Compose versión 3.5 es la 17.12.0+, pero se recomienda tener la versión estable más actualizada.
