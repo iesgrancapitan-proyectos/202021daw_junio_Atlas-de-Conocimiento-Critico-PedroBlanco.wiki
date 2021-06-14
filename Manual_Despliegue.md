@@ -6,11 +6,23 @@ _Está página tendrá el indice de contenidos del manual, y sus correspondiente
 
 ---
 
+## Requisitos del sistema
+
+* Linux:
+  * Arquitectura: ```amd64```.
+* Docker:
+  * Versión: 17.12.0+
+    * Versión mínima para soportar archivos Compose versión 3.5, pero se recomienda tener la versión estable más actualizada
+    * Versión utilizada: 20.10.7 a 2021-06-02).
+  * Componente ```Docker-compose``` instalado:
+    * Versión utilizada: 1.29.2 a 2021-05-10.
+    * Necesita ```Python 3```.
+
 ## Configuración y despliegue inicial
 
 ### Descarga del repositorio
 
-Cambiar ```develop``` por la rama que deseemos utilizar y ejecutar la orden en el raiz del directorio:
+Cambiar ```develop``` por la rama que deseemos utilizar y ejecutar la orden en el raiz del directorio padre de donde vamos a descargar el proyecto (la carpeta de destino es ```atlas```):
 
 ```shell
 git clone --recurse-submodules --branch develop https://github.com/iesgrancapitan-proyectos/202021daw_junio_Atlas-de-Conocimiento-Critico-PedroBlanco.git atlas
@@ -20,11 +32,11 @@ La carpeta ```atlas``` no debe existir o debe estar vacía.
 
 ### Configuración del framework Laravel
 
-Crear atlas/atlas/.env mediante copia de atlas/atlas/.env.example modificando:
+Crear atlas/atlas/.env mediante copia de atlas/atlas/.env.example modificando las líneas marcadas con ```+```:
 
 ```ini
 +APP_NAME=Atlas
-+APP_ENV=local
+APP_ENV=local
 APP_KEY=
 +APP_DEBUG=true
 +APP_URL=http://localhost
@@ -40,7 +52,10 @@ DB_PORT=3306
 +DB_PASSWORD=atlas
 ```
 
-* Nota: Poniendo ```APP_DEBUG=false``` estamos diciendo a Laravel que vamos a ejecutar la aplicación en un entorno de producción. FIXME: Hay que comprobar los cambios que debemos realizar (y los que Laravel realiza)
+* Nota: Poniendo ```APP_DEBUG=false``` estamos diciendo a Laravel que vamos a ejecutar la aplicación en un entorno de producción.
+* Nota 2: FIXME: Hay que comprobar los cambios que debemos realizar (y los que Laravel realiza).
+  * Desactivar Telescope, Debugbar y alguna cosa más.
+  * Cambiar los comandos para compilar recursos de ```dev``` a ```prod```.
 
 ### Configuración de los contenedores
 
@@ -61,6 +76,8 @@ Configurar en ```laradock-atlas-daw\nginx\sites\atlas.conf``` la línea apropiad
 ```conf
     server_name atlas.test;
 ```
+
+El archivo completo quedaría:
 
 ```conf
 server {
@@ -121,12 +138,12 @@ atlas/laradock-atlas-daw$ docker-compose up -d
 Ejecutar dentro del contenedor ```workspace```:
 
 ```shell
-composer install
-npm install && npm run dev
+docker exec -w /var/www/atlas <contenedor_workspace> composer install
+docker exec -w /var/www/atlas <contenedor_workspace> npm install && npm run dev
 
-php artisan key:generate
-php artisan migrate --seed
-php artisan config:cache
+docker exec -w /var/www/atlas <contenedor_workspace> php artisan key:generate
+docker exec -w /var/www/atlas <contenedor_workspace> php artisan migrate --seed
+docker exec -w /var/www/atlas <contenedor_workspace> php artisan config:cache
 ```
 
 Después ya no necesitamos el contenedor ```workspace``` y podemos pararlo.
@@ -134,8 +151,8 @@ Después ya no necesitamos el contenedor ```workspace``` y podemos pararlo.
 * Nota 1: FIXME: ¿Cambiar npm para usar ```npm install --production && npm run prod``` (es así?)? Hace falta comprobar que no se instalan las dependencias de desarrollo.
 * Nota 2: FIXME: En producción creo que debe forzarse la siembra de la BD.
 * Nota 3: FIXME: ¿Es necesaria la limpieza de configuración?
-* Nota 4: FIXME: Hay que tener en cuenta el directorio de entrada a ```workspace``` o ejecutarlo mediante ```docker exec```
-* Nota 5: FIXME: Script/Contenedor para configuración inicial o después de una actualización (ver https://docs.docker.com/compose/profiles/ )
+* ~~Nota 4: FIXME: Hay que tener en cuenta el directorio de entrada a ```workspace``` o ejecutarlo mediante ```docker exec```~~
+* Nota 5: FIXME: Script~~/Contenedor~~ para configuración inicial o después de una actualización (para contenedor ver [Perfiles en Docker Compose] ).
 * Nota 6: FIXME: Automatizar la instalación de la aplicación
 
 ## Actualización de la aplicación
@@ -191,9 +208,15 @@ docker exec -w /var/www/atlas <contenedor_workspace> php artisan migrate --seed
 docker exec -w /var/www/atlas <contenedor_workspace> php artisan config:cache
 ```
 
-Después ya no necesitamos el contenedor ```workspace``` y podemos pararlo.
+Después ya no necesitamos el contenedor ```workspace``` y podemos pararlo:
+
+```shell
+docker stop <contenedor_workspace>
+```
 
 * Nota: FIXME: ¿Hay que limpiar más cachés aparte de la de configuración, p.e. iconos, ...?
-* Nota 2: FIXME: Hay que tener en cuenta el directorio de entrada a ```workspace``` y/o ejecutarlo mediante ```docker exec ...```
-* Nota 3: FIXME: Reconfigurar nginx antes de iniciar los contenedores o hacer que la configuración sobreviva a un pull.
+* ~~Nota 2: FIXME: Hay que tener en cuenta el directorio de entrada a ```workspace``` y/o ejecutarlo mediante ```docker exec ...```~~
+* ~~Nota 3: FIXME: Reconfigurar nginx antes de iniciar los contenedores o hacer que la configuración sobreviva a un pull.~~
 * Nota 4: FIXME: Automatizar la actualización de la aplicación
+
+[Perfiles en Docker Compose]: https://docs.docker.com/compose/profiles/
