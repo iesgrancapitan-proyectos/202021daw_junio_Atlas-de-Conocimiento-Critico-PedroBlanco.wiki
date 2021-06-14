@@ -18,7 +18,7 @@ _Está página tendrá el indice de contenidos del manual, y sus correspondiente
     * 8081: (opcional)
       * Adminer, gestión de la BD.
     * 2222: (opcional)
-      * Acceso SSH al contenedor ```workspace```.
+      * Acceso SSH al contenedor ```atlas_workspace```.
   * Ejecutable
 * Docker:
   * Versión utilizada: 20.10.7 a 2021-06-02).
@@ -148,7 +148,7 @@ atlas/laradock-atlas-daw$ docker-compose up -d
 
 ##### Opción A: Tomar los valores de configuración de forma automática
 
-A continuación, ejecutaremos en el directorio raiz del repositorio ```atlas/``` (del que cuelgan ```atlas/``` y ```laradock-atlas-daw```):
+Ejecutaremos en el directorio raiz del repositorio ```atlas/``` (del que cuelgan ```atlas/``` y ```laradock-atlas-daw```) las siguientes órdenes:
 
 ```shell
 set -a
@@ -183,7 +183,7 @@ Si todo va bien __no veremos ningún mensaje__ como resultado.
 
 #### Datos de la aplicación
 
-Ejecutar dentro del contenedor ```workspace```:
+Ejecutar dentro del contenedor ```atlas_workspace```:
 
 ```shell
 docker exec -w /var/www/atlas atlas_workspace composer install
@@ -255,7 +255,7 @@ docker exec -w /var/www/atlas atlas_workspace php artisan migrate --seed
 docker exec -w /var/www/atlas atlas_workspace php artisan config:cache
 ```
 
-Después ya no necesitamos el contenedor ```workspace``` y podemos pararlo:
+Después ya no necesitamos el contenedor ```atlas_workspace``` y podemos pararlo:
 
 ```shell
 docker stop atlas_workspace
