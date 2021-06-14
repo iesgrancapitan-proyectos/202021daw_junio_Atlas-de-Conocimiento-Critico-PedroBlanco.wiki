@@ -18,7 +18,7 @@ _Está página tendrá el indice de contenidos del manual, y sus correspondiente
     * 8081: (opcional)
       * Adminer, gestión de la BD.
     * 2222: (opcional)
-      * Acceso SSH al contenedow ```workspace```.
+      * Acceso SSH al contenedor ```workspace```.
   * Ejecutable
 * Docker:
   * Versión utilizada: 20.10.7 a 2021-06-02).
@@ -76,7 +76,7 @@ Crear ```atlas/laradock-atlas-daw/.env``` mediante copia de ```atlas/laradock-at
 +COMPOSE_PROJECT_NAME=atlas
 ```
 
-La segunda línea es opcional y sirve para prefijar los contenedores y distinguirlos de otros (es útil en caso de usar varios proyectos con Laradock).
+La segunda línea es opcional y sirve para prefijar los contenedores y distinguirlos de otros (es útil en caso de usar varios proyectos con Laradock); si no lo cambiamos, podremos usar los nombres de contenedores por defecto (de este manual).
 
 ### Configurar nginx
 
@@ -154,21 +154,21 @@ A continuación, ejecutaremos en el directorio raiz del repositorio ```atlas/```
 set -a
 source atlas/.env
 source laradock-atlas-daw/.env
-envsubst < install/atlas-init.sql | docker exec -it <contenedor_mariadb> mysql -u root --password=$MARIADB_ROOT_PASSWORD
+envsubst < install/atlas-init.sql | docker exec -it atlas_mariadb mysql -u root --password=$MARIADB_ROOT_PASSWORD
 ```
 
 ##### Opción B: Tomar los valores de configuración de forma manual (o por defecto)
 
-Si hemos cambiado el archivo ```atlas/atlas/.env``` las credenciales de MARIADB, deberemos editar el archivo ```install/atlas-init-default.sql``` y cargarlo en la base de datos que está en el contenedor ```mariadb``` averiguando su dirección IP y ejecutando en conjunto:
+Si hemos cambiado el archivo ```atlas/atlas/.env``` las credenciales de MARIADB, deberemos editar el archivo ```install/atlas-init-default.sql``` y cargarlo en la base de datos que está en el contenedor ```atlas_mariadb``` averiguando su dirección IP, pero si nuestro contenedor ya no se llama así (por haber cambiado el prefijo) podemos ejecutar:
 
 ```shell
 docker ps | grep mariadb
 ```
 
-Aquí nos aparece los contenedores con mariadb en ejecución; deberemos buscar el primer campo de nuestro contenedor, que será <id_contenedor> en la siguiente orden
+Aquí nos aparece los contenedores con mariadb en ejecución; deberemos buscar el primer campo de nuestro contenedor, que será por defecto atlas_mariadb y ejecutar la siguiente orden:
 
 ```shell
-docker container inspect <id_contenedor> | grep \"IPAddress\"
+docker container inspect atlas_mariadb | grep \"IPAddress\"
 ```
 
 De aquí tomaremos la dirección IP para usarla a continuación como <IP_contenedor>
@@ -186,20 +186,20 @@ Si todo va bien __no veremos ningún mensaje__ como resultado.
 Ejecutar dentro del contenedor ```workspace```:
 
 ```shell
-docker exec -w /var/www/atlas <contenedor_workspace> composer install
-docker exec -w /var/www/atlas <contenedor_workspace> npm install
-docker exec -w /var/www/atlas <contenedor_workspace> npm run dev
-docker exec -w /var/www/atlas <contenedor_workspace> php artisan key:generate
-docker exec -w /var/www/atlas <contenedor_workspace> php artisan migrate --seed
-docker exec -w /var/www/atlas <contenedor_workspace> php artisan config:cache
+docker exec -w /var/www/atlas atlas_workspace composer install
+docker exec -w /var/www/atlas atlas_workspace npm install
+docker exec -w /var/www/atlas atlas_workspace npm run dev
+docker exec -w /var/www/atlas atlas_workspace php artisan key:generate
+docker exec -w /var/www/atlas atlas_workspace php artisan migrate --seed
+docker exec -w /var/www/atlas atlas_workspace php artisan config:cache
 ```
 
-Después ya no necesitamos el contenedor ```workspace``` y podemos pararlo.
+Después ya no necesitamos el contenedor ```atlas_workspace``` y podemos pararlo.
 
 * Nota 1: FIXME: ¿Cambiar npm para usar ```npm install --production && npm run prod``` (es así?)? Hace falta comprobar que no se instalan las dependencias de desarrollo.
 * Nota 2: FIXME: En producción creo que debe forzarse la siembra de la BD.
 * Nota 3: FIXME: ¿Es necesaria la limpieza de configuración?
-* ~~Nota 4: FIXME: Hay que tener en cuenta el directorio de entrada a ```workspace``` o ejecutarlo mediante ```docker exec```~~
+* ~~Nota 4: FIXME: Hay que tener en cuenta el directorio de entrada a ```atlas_workspace``` o ejecutarlo mediante ```docker exec```~~
 * Nota 5: FIXME: Script~~/Contenedor~~ para configuración inicial o después de una actualización (para contenedor ver [Perfiles en Docker Compose] ).
 * Nota 6: FIXME: Automatizar la instalación de la aplicación
 
@@ -245,25 +245,24 @@ atlas/laradock-atlas-daw$ docker-compose up -d
 
 Con la actualización puede que sea necesario reconfigur la aplicación y la BD (p.e. si ha habido cambios en el esquema).
 
-Para ello, ejecutamos en el contenedor ```workspace``` (el nombre variará en cada instalación según la configuración) las siguientes órdenes:
+Para ello, ejecutamos en el contenedor ```atlas_workspace``` (el nombre variará en cada instalación según la configuración) las siguientes órdenes:
 
 ```shell
-docker exec -w /var/www/atlas <contenedor_workspace> composer install
-docker exec -w /var/www/atlas <contenedor_workspace> npm install && npm run dev
-
-docker exec -w /var/www/atlas <contenedor_workspace> php artisan key:generate
-docker exec -w /var/www/atlas <contenedor_workspace> php artisan migrate --seed
-docker exec -w /var/www/atlas <contenedor_workspace> php artisan config:cache
+docker exec -w /var/www/atlas atlas_workspace composer install
+docker exec -w /var/www/atlas atlas_workspace npm install && npm run dev
+docker exec -w /var/www/atlas atlas_workspace php artisan key:generate
+docker exec -w /var/www/atlas atlas_workspace php artisan migrate --seed
+docker exec -w /var/www/atlas atlas_workspace php artisan config:cache
 ```
 
 Después ya no necesitamos el contenedor ```workspace``` y podemos pararlo:
 
 ```shell
-docker stop <contenedor_workspace>
+docker stop atlas_workspace
 ```
 
 * Nota: FIXME: ¿Hay que limpiar más cachés aparte de la de configuración, p.e. iconos, ...?
-* ~~Nota 2: FIXME: Hay que tener en cuenta el directorio de entrada a ```workspace``` y/o ejecutarlo mediante ```docker exec ...```~~
+* ~~Nota 2: FIXME: Hay que tener en cuenta el directorio de entrada a ```atlas_workspace``` y/o ejecutarlo mediante ```docker exec ...```~~
 * ~~Nota 3: FIXME: Reconfigurar nginx antes de iniciar los contenedores o hacer que la configuración sobreviva a un pull.~~
 * Nota 4: FIXME: Automatizar la actualización de la aplicación
 
