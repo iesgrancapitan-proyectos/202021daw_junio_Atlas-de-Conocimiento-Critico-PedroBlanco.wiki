@@ -10,9 +10,12 @@ _Está página tendrá el indice de contenidos del manual, y sus correspondiente
 
 * Linux:
   * Arquitectura: ```x86_64 / amd64```.
-  * Acceso a consola (p.e. SSH).
+  * Acceso a consola (p.e. SSH) con un usuario con permisos para crear contenedores Docker.
+  * Sistema de control de versiones ```git```
   * Ejecutable ```envsubst```
     * En Debian y derivadas suele estar en el paquete ```gettext-base```
+  * Ejecutable ```mysql```, cliente de consola de mysql/mariadb (opcional).
+    * En Debian y derivadas se pueden usar los paquetes ```mariadb-client``` y ```mysql-client```
   * Puertos libres y abiertos:
     * 80, 443:
       * Aplicación Atlas.
@@ -20,8 +23,6 @@ _Está página tendrá el indice de contenidos del manual, y sus correspondiente
       * Adminer, gestión de la BD.
     * 2222: (opcional)
       * Acceso SSH al contenedor ```atlas_workspace```.
-  * Ejecutable ```mysql``` (cliente de consola de mysql/mariadb).
-    * En Debian y derivadas se pueden usar los paquetes ```mariadb-client``` y ```mysql-client```
 * Docker:
   * Versión utilizada: 20.10.7 a 2021-06-02.
     * La versión mínima para soportar archivos Compose versión 3.5 es la 17.12.0+, pero se recomienda tener la versión estable más actualizada.
