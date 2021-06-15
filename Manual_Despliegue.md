@@ -1,8 +1,10 @@
 # Manual de Despliegue de la aplicación Atlas
 
+Los párrafos iniciales en cursiva se eliminarán de la documentación final.
+
 _Sección dedicada al desarrollo de la documentación necesaria para el despliegue/instalación del Proyecto Integrado._
 
-_Está página tendrá el indice de contenidos del manual, y sus correspondientes páginas dentro de su carpeta correspondiente numerando las páginas de la misma forma que se han estrucutrado en la Documentación del Proyecto_
+_Está página tendrá el indice de contenidos del manual, y sus correspondientes páginas dentro de su carpeta correspondiente numerando las páginas de la misma forma que se han estrucutrado en la Documentación del Proyecto._
 
 ---
 
@@ -145,7 +147,7 @@ Creamos los contenedores y los levantamos con la orden:
 atlas/laradock-atlas-daw$ docker-compose up -d
 ```
 
-### Configuración inicial 
+### Configuración inicial
 
 #### Creación y configuración de la base de datos
 
