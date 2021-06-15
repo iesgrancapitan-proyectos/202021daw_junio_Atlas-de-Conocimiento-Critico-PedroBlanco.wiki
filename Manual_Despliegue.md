@@ -37,7 +37,7 @@ _Está página tendrá el indice de contenidos del manual, y sus correspondiente
 Para desplegar e instalar de forma automática la aplicación se puede ejecutar el script ```atlas-quick-start.sh``` que se encuentra en la carpeta raiz del repositorio:
 
 ```shell
-git clone --recurse-submodules --branch develop https://github.com/iesgrancapitan-proyectos/202021daw_junio_Atlas-de-Conocimiento-Critico-PedroBlanco.git atlas
+git clone --recurse-submodules --branch main https://github.com/iesgrancapitan-proyectos/202021daw_junio_Atlas-de-Conocimiento-Critico-PedroBlanco.git atlas
 cd atlas
 bash atlas-quick-start.sh
 ```
@@ -58,10 +58,10 @@ Nota: Al usar un dominio ```.local```, suponemos que el sistema tiene configurad
 
 ### Descarga del repositorio
 
-Cambiar ```develop``` por la rama que deseemos utilizar y ejecutar la orden en el raiz del directorio padre de donde vamos a descargar el proyecto (la carpeta de destino es ```atlas```):
+Cambiar ```main``` por la rama que deseemos utilizar y ejecutar la orden en el raiz del directorio padre de donde vamos a descargar el proyecto (la carpeta de destino es ```atlas```):
 
 ```shell
-git clone --recurse-submodules --branch develop https://github.com/iesgrancapitan-proyectos/202021daw_junio_Atlas-de-Conocimiento-Critico-PedroBlanco.git atlas
+git clone --recurse-submodules --branch main https://github.com/iesgrancapitan-proyectos/202021daw_junio_Atlas-de-Conocimiento-Critico-PedroBlanco.git atlas
 ```
 
 La carpeta ```atlas``` no debe existir o debe estar vacía.
