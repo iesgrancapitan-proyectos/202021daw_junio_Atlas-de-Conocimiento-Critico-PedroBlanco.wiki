@@ -32,6 +32,28 @@ _Está página tendrá el indice de contenidos del manual, y sus correspondiente
     * Versión utilizada: 1.29.2 a 2021-05-10.
     * Necesita ```Python 3```.
 
+## Despliegue rápido local
+
+Para desplegar instalar de forma automática la aplicación se puede ejecutar el script ```atlas-quick-start.sh``` que se encuentra en la carpeta raiz del repositorio:
+
+```shell
+git clone --recurse-submodules --branch develop https://github.com/iesgrancapitan-proyectos/202021daw_junio_Atlas-de-Conocimiento-Critico-PedroBlanco.git atlas
+cd atlas
+bash atlas-quick-start.sh
+```
+
+Una vez se ha ejecutado el script, deberíamos poder acceder a la aplicación instalada en [http://localhost/](http://localhost/).
+
+Este script instala la aplicación con los valores por defecto.
+
+Para que esta instalación del servidor sea accesible desde otros equipos de la red, sólo hay que cambiar una línea en  ```laradock-atlas-daw\nginx\sites\atlas.conf``` con el nombre por el que responde la máquina; p.e. si la máquina se llama ```ubuntu1```, se puede usar ```ubuntu1.local``` y la línea quedaría así:
+
+```conf
+    server_name ```ubuntu1.local```;
+```
+
+Nota: Al usar un dominio ```.local```, suponemos que el sistema tiene configurado Multicast DNS (mDNS).
+
 ## Configuración y despliegue inicial
 
 ### Descarga del repositorio
@@ -85,7 +107,7 @@ La segunda línea es opcional y sirve para prefijar los contenedores y distingui
 
 ### Configurar nginx
 
-Configurar en ```laradock-atlas-daw\nginx\sites\atlas.conf``` la línea apropiada (nombre por el que queremos que responda la máquina):
+Configurar en ```laradock-atlas-daw\nginx\sites\atlas.conf``` la línea apropiada con nombre por el que queremos que responda la máquina (en este ejemplo es ```atlas.test```):
 
 ```conf
     server_name atlas.test;
