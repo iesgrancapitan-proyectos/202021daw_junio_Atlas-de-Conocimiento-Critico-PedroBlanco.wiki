@@ -1,6 +1,6 @@
 # Manual de Despliegue de la aplicación Atlas
 
-Los párrafos iniciales en cursiva se eliminarán de la documentación final.
+Los párrafos iniciales en cursiva se eliminarán de la documentación final. También hay que eliminar las notas que tengan las etiquetas FIXED (temas arreglados) y las que tengan FIXME (documentando en otra parte si es preciso).
 
 _Sección dedicada al desarrollo de la documentación necesaria para el despliegue/instalación del Proyecto Integrado._
 
