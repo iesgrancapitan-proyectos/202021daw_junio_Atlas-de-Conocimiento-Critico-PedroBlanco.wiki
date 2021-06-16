@@ -95,9 +95,10 @@ DB_PORT=3306
 +DB_PASSWORD=atlas
 ```
 
-- Nota: Poniendo ```APP_DEBUG=false``` estamos diciendo a Laravel que vamos a ejecutar la aplicación en un entorno de producción.
-- Nota 2: FIXME: Hay que comprobar los cambios que debemos realizar (y los que Laravel realiza).
+- Nota: FIXME: Ahora mismo con ```APP_DEBUG=false``` estamos diciendo a Laravel que vamos a ejecutar la aplicación en un entorno de desarrollo; debenos cambiarlo a producción.
+- Nota 2: FIXME: Hay que comprobar los cambios que debemos realizar (y los que Laravel realiza) para pasar de desarrollo a producción:
   - Desactivar Telescope, Debugbar y alguna cosa más.
+    - Se supone que deben estar en la sección de dependencias de desarrollo.
   - Cambiar los comandos para compilar recursos de ```dev``` a ```prod```.
 
 ### Configuración de los contenedores
@@ -232,18 +233,19 @@ docker exec -w /var/www/atlas atlas_workspace_1 composer install
 docker exec -w /var/www/atlas atlas_workspace_1 npm install
 docker exec -w /var/www/atlas atlas_workspace_1 npm run dev
 docker exec -w /var/www/atlas atlas_workspace_1 php artisan key:generate
-docker exec -w /var/www/atlas atlas_workspace_1 php artisan migrate --seed
+docker exec -w /var/www/atlas atlas_workspace_1 php artisan migrate
+docker exec -w /var/www/atlas atlas_workspace_1 php artisan db:seed --force
 docker exec -w /var/www/atlas atlas_workspace_1 php artisan config:cache
 ```
 
 Después ya no necesitamos el contenedor ```atlas_workspace_1``` y podemos pararlo.
 
 - Nota 1: FIXME: ¿Cambiar npm para usar ```npm install --production && npm run prod``` (es así?)? Hace falta comprobar que no se instalan las dependencias de desarrollo.
-- Nota 2: FIXME: En producción creo que debe forzarse la siembra de la BD.
-- Nota 3: FIXME: ¿Es necesaria la limpieza de configuración?
-- ~~Nota 4: FIXME: Hay que tener en cuenta el directorio de entrada a ```atlas_workspace_1``` o ejecutarlo mediante ```docker exec```~~
-- Nota 5: FIXME: Script~~/Contenedor~~ para configuración inicial o después de una actualización (para contenedor ver [Perfiles en Docker Compose] ).
-- Nota 6: FIXME: Automatizar la instalación de la aplicación
+- Nota 2: FIXED: ~~En producción creo que debe forzarse la siembra de la BD.~~
+- Nota 3: FIXED: ~~¿Es necesaria la limpieza de configuración?~~ Es necesaria la regeneración por si han cambiado datos en ```.env```
+- Nota 4: FIXED: ~~Hay que tener en cuenta el directorio de entrada a ```atlas_workspace_1``` o ejecutarlo mediante ```docker exec```~~
+- Nota 5: FIXED: ~~Script para configuración inicial o después de una actualización (para contenedor ver [Perfiles en Docker Compose] ).~~
+- Nota 6: FIXME: Comprobar efectos secundarios de ```php artisan key:generate``` (tiene que ver con cadenas encriptadas y ¿contraseñas?).
 
 ## Actualización de la aplicación
 
@@ -304,8 +306,8 @@ docker stop atlas_workspace_1
 ```
 
 - Nota: FIXME: ¿Hay que limpiar más cachés aparte de la de configuración, p.e. iconos, ...?
-- ~~Nota 2: FIXME: Hay que tener en cuenta el directorio de entrada a ```atlas_workspace_1``` y/o ejecutarlo mediante ```docker exec ...```~~
-- ~~Nota 3: FIXME: Reconfigurar nginx antes de iniciar los contenedores o hacer que la configuración sobreviva a un pull.~~
-- Nota 4: FIXME: Automatizar la actualización de la aplicación
+- Nota 2: FIXED: ~~Hay que tener en cuenta el directorio de entrada a ```atlas_workspace_1``` y/o ejecutarlo mediante ```docker exec ...```~~
+- Nota 3: FIXED: ~~Reconfigurar nginx antes de iniciar los contenedores o hacer que la configuración sobreviva a un pull.~~
+- Nota 4: FIXED: ~~Automatizar la actualización de la aplicación~~ Actualización automatizándose con ```atlas-quick-start.sh```
 
 [Perfiles en Docker Compose]: https://docs.docker.com/compose/profiles/
