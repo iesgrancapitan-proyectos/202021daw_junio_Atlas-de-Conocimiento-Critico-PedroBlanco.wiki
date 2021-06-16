@@ -245,7 +245,7 @@ Después ya no necesitamos el contenedor ```atlas_workspace_1``` y podemos parar
 - Nota 3: FIXED: ~~¿Es necesaria la limpieza de configuración?~~ Es necesaria la regeneración por si han cambiado datos en ```.env```
 - Nota 4: FIXED: ~~Hay que tener en cuenta el directorio de entrada a ```atlas_workspace_1``` o ejecutarlo mediante ```docker exec```~~
 - Nota 5: FIXED: ~~Script para configuración inicial o después de una actualización (para contenedor ver [Perfiles en Docker Compose] ).~~
-- Nota 6: FIXME: Comprobar efectos secundarios de ```php artisan key:generate``` (tiene que ver con cadenas encriptadas y ¿contraseñas?).
+- Nota 6: FIXED: ~~Comprobar efectos secundarios de ```php artisan key:generate```~~ Se usa para encriptar las cookies de sesión y si se usa para encriptar a mano (cosa que no hago). Ver [APP_KEY And You](https://tighten.co/blog/app-key-and-you/) para información más detallada
 
 ## Actualización de la aplicación
 
