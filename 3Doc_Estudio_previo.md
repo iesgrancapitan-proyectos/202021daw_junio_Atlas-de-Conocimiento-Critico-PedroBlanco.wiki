@@ -2,11 +2,17 @@
 
 ### 3.1. Estado actual
 
-_Descripción del estado actual del problema propuesto. Si ya hay una solución, describirla._
+El programa Innovanda es una comunidad de personas innovadoras de la Junta de Andalucía, impulsada por el Instituto Andaluz de Administración Pública. Es una rama paralela a la Gestión del Conocimiento que se lleva a cabo en el programa Embajadores del Conocimiento.
+
+InnovAnda está trabajando de manera intensa con la pretensión de ser un referente en innovación pública dentro de la Junta de Andalucía. La innovación de abajo arriba, para que los protagonistas seamos las personas que conocemos el día a día de la administración, para que seamos los que promovamos en cambio que tanto deseamos y que seguro llegará.
+
+El gran objetivo de esta comunidad es consolidar un espacio abierto de trabajo en red que multiplique el número de personas y proyectos innovadores de calidad puestos en marcha en la administración pública andaluza. Queremos una administración moderna, actual y nosotros podemos dar el paso.
+
+Hace unos días, se inauguró una iniciativa de participación por parte del proyecto  de "Participación" que InnovAnda está llevando a cabo este año y nos proponía usar el "[Mapa geográfico de InnovAnda](https://padlet.com/Comunidad_InnovAnda/tnt3u0oy0rlz6b6q)" para que podamos encontrarnos y ver el mapa de Andalucía, cada vez con más puntos identificativos de personas comprometidas con la innovación. Para hacernos sentir parte de una verdadera comunidad de la innovación y poner en valor el trabajo colaborativo.
 
 ### 3.2. Estudio de soluciones existentes
 
-_Búsqueda y descripción de soluciones a ese problema ya instaladas en otros sitios._
+El llamado "[Mapa geográfico de InnovAnda](https://padlet.com/Comunidad_InnovAnda/tnt3u0oy0rlz6b6q)" es una especie de panel compartido, con un mapa de Andalucía de fondo, implementado en la herramienta [Padlet](https://padlet.com/) y en el cada persona debe "pinchar" un marcador donde considere oportuno.
 
 #### Observatorio de Prácticas Innovadoras en el Manejo de Enfermedades Crónicas Complejas
 
@@ -33,6 +39,14 @@ a orientado a realizar aplicaciones de cualquier complejidad en unos tiempos muy
 El portal [OPIMEC] ha sido desarrollado íntegramente por personal propio de la [Escuela Andaluza de Salud Pública].
 
 #### Curso de Mapeo de Iniciativas Innovadoras en la Junta de Andalucía
+
+En la línea de los cursos para la innovación de los que se nutre Innovanda, se realizó en 2018 el curso "Mapeo de Iniciativas Innovadoras" en el cual participé.
+
+Si bien el curso consistía en aprender a identificar las iniciativas innovadoras, en la última sesión una actividad colaborativa tuvo como fruto el diseño en papel de una especie de directorio de dichas iniciativas. Hice un prototipo pensado originalmente para poder enviarse por correo electrónico pero que al final tuvo que alojarse en mi página personal de GitHub.
+
+La idea de los organizadores era encargar a una empresa la elaboración posterior de una herramienta similar (aunque no contemplaba la geolocalización todavía).
+
+En colaboración con el docente del curso, Amalio Rey, y con otra participante, Lucía Quiroga, intentamos sacar adelante un proyecto más ambicioso, pero por problemas de agenda la iniciativa acabó por desaparecer.
 
 * [https://pedroblanco.github.io/mapeo/](https://pedroblanco.github.io/mapeo/)
 * [https://luciaquirogarey.wixsite.com/innovacatalogojunta](https://luciaquirogarey.wixsite.com/innovacatalogojunta)

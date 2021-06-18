@@ -6,8 +6,11 @@ _Para cada objetivo, grado de consecución (totalmente terminado, parcialmente r
 
 ### 8.2. Problemas encontrados
 
-_Descripción de los principales problemas encontrados, las soluciones propuestas y la solución adoptada, justifcando su elección._
+- Tecnologías de "fácil" uso que son imposibles de usar (Laravel+JetStream+Vue+Inertia).
+- Tecnologías de "fácil" uso, pero sin la suficiente madurez en la documnentación o en el saber común (Laravel+JetStream+LiveWire+Alpine).
+- He intentado desarrollar varios aspectos de la aplicación en paralelo, pero la interdependencia de los pasos me ha llevado a malgastar esfuerzos en iniciativas que posteriormente se descartaban (Vue-design-system).
+- He intentado aprender demasiadas cosas a la vez, sin contar con una base segura de conocimientos y experiencia, convirtiendo este proyecto es un camino de investigación, descubrimiento y aprendizaje mediante prueba y error, con más error que prueba.
 
 ### 8.3. Futuras mejoras
 
-_Posibilidades de ampliación o mejora del proyecto._
+

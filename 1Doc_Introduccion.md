@@ -1,7 +1,5 @@
 ## 1. Introducción
 
-_Breve introducción al problema propuesto._
-
 El alumno forma parte del Grupo _"Identificación de Conocimiento Crítico"_, dentro del Programa _"Embajadores del Conocimiento"_, que es parte de la estrategia de Gestión del Conocimiento desarrollada por el Instituto Andaluz de Administración Pública (IAAP), de la Junta de Andalucía.
 
 En este ámbito, se puede definir la Gestión del Conocimiento como el conjunto de estrategias, proyectos, actuaciones e iniciativas destinadas a mejorar la productividad del personal al servicio de la administración pública, mediante un uso eficiente del conocimiento existente, individual y colectivo, tangible-explícito (datos, documentos,...) e intangible-tácito (experiencia, capacidades,...).
