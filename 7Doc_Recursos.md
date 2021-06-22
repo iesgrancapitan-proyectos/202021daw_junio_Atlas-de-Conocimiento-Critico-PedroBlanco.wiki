@@ -33,7 +33,7 @@ Los paquetes y extensiones de Git que estoy usando son:
 * [Git for Windows]
 * [Git Extensions]
 * [GitHub Desktop]
-* [GitHub Desktop CLI]
+* [GitHub CLI]
 * Extensiones de Git para [Visual Studio Code] (instaladas en [VSCodium])
 
 ### 7.2.3. Lenguaje, librerías y _frameworks_
