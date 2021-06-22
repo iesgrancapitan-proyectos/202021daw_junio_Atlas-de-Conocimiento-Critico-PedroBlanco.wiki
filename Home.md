@@ -22,5 +22,3 @@ Puedes acceder a cualquiera de ellos en las siguientes secciones de la Wiki:
 4. [Manual de Usuario](Manual_Usuario)
 
 __**Ayuda:**_ [Documentación oficial de Github sobre la creación de páginas](https://docs.github.com/es/github/writing-on-github/basic-writing-and-formatting-syntax)_
-
-__**Nota:**_ En proceso de sustituir el texto genérico en cursiva en todos los documentos por la información correcta._

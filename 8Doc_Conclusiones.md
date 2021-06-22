@@ -2,8 +2,6 @@
 
 ### 8.1. Grado de consecución de objetivos
 
-_Para cada objetivo, grado de consecución (totalmente terminado, parcialmente realizado, no abordado, no implementado...) y justificación en caso de que no esté totalmente terminado._
-
 ### 8.2. Problemas encontrados
 
 - Tecnologías de "fácil" uso que son imposibles de usar (Laravel+JetStream+Vue+Inertia).

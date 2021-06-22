@@ -1,7 +1,5 @@
 ## 10. Anexos
 
-_Por ejemplo, planos, especificaciones de los programas que se usen..._
-
 ### 10.1. Generación de documentación en un único archivo HTML
 
 Estoy usando [yakivmospan/github-wikito-converter], que es un generador de documentación a partir de un Wiki de GitHub (o con formato en Markdown). En teoría permitiría generar tanto un archivo HTML como un archivo PDF, pero me da error al generar el archivo PDF (parece que tiene que ver con el resaltado de sintaxis).
